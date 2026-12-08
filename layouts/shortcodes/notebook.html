@@ -1,0 +1,11 @@
+{{- $url := printf "%s.html" (.Get 0) | relURL -}}
+<p>
+  <a href="{{ $url }}"
+    >Click here to view this notebook in full screen</a
+  >
+</p>
+<iframe
+  src="{{ $url }}"
+  style="height:{{ .Get 1 }}px;width:100%;border:none;overflow:hidden;"
+  scrolling="no"
+></iframe>

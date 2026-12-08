@@ -1,0 +1,15 @@
+{{- $name := .Get 0 -}}
+{{- $height := .Get 1 | default 500 -}}
+{{- if and $name (eq $name (path.Base $name)) (eq (path.Ext $name) ".html") -}}
+  {{- $source := printf "%s/%s" (path.Dir .Page.File.Path) $name -}}
+  {{- $source = path.Join "content" $source -}}
+  {{- if fileExists $source -}}
+    {{- $pagePath := strings.TrimPrefix site.Home.RelPermalink .Page.RelPermalink -}}
+    {{- $file := resources.FromString (path.Join $pagePath $name) (readFile $source) -}}
+    <iframe src="{{ $file.RelPermalink }}" title="{{ .Page.Title }} — {{ $name }}" width="100%" height="{{ $height }}" loading="lazy" style="border: 0"></iframe>
+  {{- else -}}
+    {{- errorf "%s: no se encuentra %q junto a la entrada" .Position $name -}}
+  {{- end -}}
+{{- else -}}
+  {{- errorf "%s: indica el nombre de un archivo .html junto a la entrada" .Position -}}
+{{- end -}}
