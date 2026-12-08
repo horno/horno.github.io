@@ -46,12 +46,12 @@ params:
     favicon: "<link / abs url>"
     favicon16x16: "/octopus.png"
     favicon32x32: "/octopus.png"
-    # apple_touch_icon: "<link / abs url>"
+    apple_touch_icon: "/octopus.png"
     # safari_pinned_tab: "<link / abs url>"
 
   label:
     text: "Fishbowl"
-    icon: /apple-touch-icon.png
+    icon: /octopus.png
     iconHeight: 35
 
   profileMode:
