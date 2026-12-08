@@ -7,13 +7,8 @@ hidemeta: true
 draft: false
 ---
 
-I'm a computer engineer working with AI, machine learning and statistics, applying them across different domains like industry, environmental science, and information systems.  
+I'm a computer engineer working in applied AI and ML. I get to work on different problems, mostly in industry and weather modeling.
 
-I enjoy statistical inference, time-to-event modeling, and time series, but language models and agents have been keeping me busy lately.
+I also enjoy ML fundamentals and theoretical research. Can't get representation learning out of my head lately.
 
-Outside of work I have a lot of interests, but I'll let those show up naturally rather than force a short list. This blog is where I document things after breaking them.
-
-
-
-Find me in:  
-[LinkedIn](https://linkedin.com/in/tu-perfil) | [GitHub](https://github.com/)
+Outside of work I have a lot of interests, but I'd rather not force a short list.
